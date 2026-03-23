@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Litper AI Roadmap 2026</title>
+<meta name="description" content="Roadmap de capacitación en IA para Litper Group — Cursos, herramientas y plan de acción personalizado.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06060e;--card:#0c0c1a;--hover:#12122a;--border:rgba(255,255,255,.06);--t1:#f1f5f9;--t2:#94a3b8;--t3:#475569;--indigo:#6366f1;--emerald:#34d399;--amber:#fbbf24;--rose:#f43f5e;--sky:#38bdf8;--purple:#a78bfa}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--t1);min-height:100vh;overflow-x:hidden}
+body::before{content:'';position:fixed;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 30% 20%,rgba(99,102,241,.06) 0%,transparent 50%),radial-gradient(ellipse at 70% 80%,rgba(52,211,153,.04) 0%,transparent 50%);animation:drift 20s ease-in-out infinite alternate;pointer-events:none;z-index:0}
+@keyframes drift{to{transform:translate(-3%,2%) rotate(1deg)}}
+.c{max-width:880px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+.hdr{padding:48px 0 32px;text-align:center;border-bottom:1px solid var(--border)}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(99,102,241,.08);border:1px solid rgba(99,102,241,.2);border-radius:100px;padding:6px 16px;font-size:11px;font-weight:600;color:var(--indigo);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:20px}
+.dot{width:6px;height:6px;background:var(--emerald);border-radius:50%;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+h1{font-size:clamp(28px,5vw,42px);font-weight:800;letter-spacing:-1px;line-height:1.1;margin-bottom:12px;background:linear-gradient(135deg,#fff,#94a3b8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hdr p{font-size:14px;color:var(--t2);max-width:540px;margin:0 auto;line-height:1.6}
+.tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--border);background:rgba(12,12,26,.8);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;padding:14px 16px;background:0;border:none;border-bottom:2px solid transparent;color:var(--t3);font-family:inherit;font-size:12px;font-weight:500;cursor:pointer;white-space:nowrap;transition:.25s}
+.tab:hover{color:var(--t2);background:rgba(255,255,255,.02)}
+.tab.on{color:#fff;font-weight:700;background:rgba(255,255,255,.04)}
+.lvl{display:none;padding:28px 0 40px}
+.lvl.on{display:block;animation:fadeIn .3s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.lh h2{font-size:22px;font-weight:800;margin-bottom:4px}
+.lh .sub{font-size:13px;font-style:italic}
+.cc{background:var(--card);border:1px solid var(--border);border-radius:14px;margin-bottom:14px;overflow:hidden;transition:.25s;cursor:pointer}
+.cc:hover{border-color:rgba(255,255,255,.12);background:var(--hover);transform:translateY(-1px)}
+.ct{display:flex;justify-content:space-between;align-items:flex-start;padding:18px 20px;gap:12px}
+.cn{font-size:15px;font-weight:700;line-height:1.35;flex:1}
+.pb{font-size:10px;font-weight:700;padding:3px 10px;border-radius:100px;letter-spacing:.5px;white-space:nowrap;flex-shrink:0}
+.p-a{background:rgba(244,63,94,.12);color:var(--rose)}
+.p-m{background:rgba(251,191,36,.12);color:var(--amber)}
+.p-c{background:rgba(56,189,248,.12);color:var(--sky)}
+.cm{display:flex;gap:16px;padding:0 20px 14px;flex-wrap:wrap}
+.mt{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--t3);display:flex;align-items:center;gap:5px}
+.cd{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.cc.exp .cd{max-height:400px}
+.di{padding:0 20px 18px;border-top:1px solid var(--border);padding-top:14px}
+.dr{display:flex;gap:8px;margin-bottom:10px;font-size:13px;line-height:1.5}
+.dl{font-weight:700;color:var(--t2);white-space:nowrap;min-width:120px}
+.dv{color:var(--t2)}
+.cl{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:6px 14px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--indigo);background:rgba(99,102,241,.15);border:1px solid rgba(99,102,241,.2);border-radius:8px;text-decoration:none;transition:.2s}
+.cl:hover{background:rgba(99,102,241,.25);transform:translateX(2px)}
+.qw{margin:32px 0;padding:24px;background:rgba(52,211,153,.04);border:1px solid rgba(52,211,153,.12);border-radius:16px}
+.qw h3{font-size:17px;font-weight:800;color:var(--emerald);margin-bottom:16px}
+.qi{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(52,211,153,.08);gap:12px}
+.qi:last-child{border-bottom:none}
+.qn{font-size:13px;font-weight:600}
+.qm{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--emerald);white-space:nowrap}
+.ap{margin:32px 0;padding:24px;background:rgba(99,102,241,.04);border:1px solid rgba(99,102,241,.12);border-radius:16px}
+.ap h3{font-size:17px;font-weight:800;color:var(--indigo);margin-bottom:16px}
+.as{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid rgba(99,102,241,.08);align-items:flex-start}
+.as:last-child{border-bottom:none}
+.sw{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--indigo);background:rgba(99,102,241,.15);padding:4px 10px;border-radius:6px;white-space:nowrap;min-width:50px;text-align:center}
+.sc{flex:1;font-size:13px;color:var(--t2);line-height:1.5}
+.tg{font-family:'JetBrains Mono',monospace;font-size:10px;background:rgba(255,255,255,.05);padding:2px 8px;border-radius:4px;color:var(--purple);font-weight:600;margin-left:8px}
+.ft{padding:32px 0 48px;text-align:center;font-size:11px;color:var(--t3);border-top:1px solid var(--border)}
+@media(max-width:640px){.ct{flex-direction:column;gap:8px}.dr{flex-direction:column;gap:2px}.dl{min-width:auto}.cm{gap:10px}}
+</style>
+</head>
+<body>
+<div class="c">
+
+<div class="hdr">
+  <div class="badge"><span class="dot"></span> Roadmap Activo — Marzo 2026</div>
+  <h1>Litper AI Learning Roadmap</h1>
+  <p>Plan de capacitación en IA personalizado para Litper Group. Cursos curados por nivel, con aplicación directa al negocio.</p>
+</div>
+
+<div class="tabs" id="tabs"></div>
+
+<div id="content"></div>
+
+<div class="qw">
+  <h3>⚡ Quick Wins — Recursos gratis para empezar HOY</h3>
+  <div class="qi"><span class="qn">ChatGPT / Claude — Practicar prompt engineering diario</span><span class="qm">0 min setup</span></div>
+  <div class="qi"><span class="qn">Google AI Essentials — Certificado en 5 horas</span><span class="qm">5 hrs · Gratis</span></div>
+  <div class="qi"><span class="qn">n8n Templates Gallery — Workflows listos para copiar</span><span class="qm">Inmediato</span></div>
+  <div class="qi"><span class="qn">HuggingFace Spaces — Probar modelos sin instalar nada</span><span class="qm">Inmediato</span></div>
+  <div class="qi"><span class="qn">DeepLearning.AI Short Courses — Cursos de 1 hora</span><span class="qm">1 hr · Gratis</span></div>
+</div>
+
+<div class="ap">
+  <h3>🗓️ Plan de acción — 12 semanas</h3>
+  <div class="as"><span class="sw">S1-2</span><span class="sc">AI for Everyone + Google AI Essentials (todo el equipo) <span class="tg">Cultura</span></span></div>
+  <div class="as"><span class="sw">S3-4</span><span class="sc">Generative AI for Everyone + práctica diaria con Claude/GPT <span class="tg">Fundamentos</span></span></div>
+  <div class="as"><span class="sw">S5-6</span><span class="sc">AI Agents (DeepLearning.AI) — Jeferson solo <span class="tg">Estrategia</span></span></div>
+  <div class="as"><span class="sw">S7-8</span><span class="sc">Experto en Automatización e IA Agéntica (n8n + MCP) <span class="tg">Técnico</span></span></div>
+  <div class="as"><span class="sw">S9-10</span><span class="sc">Google Data Analytics + aplicar a métricas Litper <span class="tg">Datos</span></span></div>
+  <div class="as"><span class="sw">S11-12</span><span class="sc">Proyecto integrador: automatizar 3 procesos con lo aprendido <span class="tg">Aplicación</span></span></div>
+</div>
+
+<div class="ft">Litper Group LLC — AI Learning Roadmap — Marzo 2026</div>
+
+</div>
+
+<script>
+const data = [
+  {
+    id:"strategic", tab:"🧠 Estratégico", title:"🧠 Nivel Estratégico — CEO & Visión",
+    sub:"Pensar IA como sistema, no como herramienta", color:"var(--indigo)",
+    courses:[
+      {n:"AI for Everyone — Andrew Ng (DeepLearning.AI)",pl:"Coursera",dur:"6 horas",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/learn/ai-for-everyone",rel:"Lenguaje común para explicar IA a Catalina, Jimmy, Evan. Frameworks para decidir qué automatizar y qué no.",pri:"ALTA",use:"Crear cultura IA en el equipo. Definir roadmap LastMile OS con criterio."},
+      {n:"Generative AI for Everyone — Andrew Ng",pl:"Coursera",dur:"4.5 horas",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/learn/generative-ai-for-everyone",rel:"Entender GPT/Claude/Gemini como sistemas, no como chatbots. Prompt engineering estratégico.",pri:"ALTA",use:"Optimizar los 96 agentes n8n. Mejor diseño de Sofía y chatbots de ventas."},
+      {n:"AI Agents — DeepLearning.AI",pl:"Coursera",dur:"4-6 horas",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/learn/ai-agents",rel:"EL curso del momento 2026. Agentes autónomos que ejecutan tareas, toman decisiones y encadenan acciones sin intervención humana.",pri:"ALTA",use:"Evolucionar los 96 agentes n8n hacia sistemas autónomos con toma de decisiones real."}
+    ]
+  },
+  {
+    id:"operations", tab:"⚙️ Operaciones", title:"⚙️ Nivel Operaciones — Automatización & E-commerce",
+    sub:"Automatizar todo lo que no requiera criterio humano", color:"var(--emerald)",
+    courses:[
+      {n:"Experto en Automatización e IA Agéntica (n8n + MCP + LangGraph)",pl:"Udemy",dur:"40+ horas",cost:"~$15 USD",lang:"ES",url:"https://www.udemy.com/",rel:"Combina tres pilares: workflows con n8n, RAG sin código y sistemas multi-agente con MCP y CrewAI. Prácticamente hecho para tu stack.",pri:"ALTA",use:"Llevar n8n al siguiente nivel. Implementar RAG para base de conocimiento Litper. Crear agentes que trabajen en equipo."},
+      {n:"Google Data Analytics Professional Certificate",pl:"Coursera",dur:"6 meses (flexible)",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/professional-certificates/google-data-analytics",rel:"Análisis de datos con hojas de cálculo, SQL, R y Tableau. Toma de decisiones basada en datos.",pri:"MEDIA",use:"Analizar métricas de Litper (CPA, delivery rate, carrier performance) con herramientas profesionales."},
+      {n:"Meta Marketing Analytics",pl:"Coursera",dur:"7 meses (flexible)",cost:"Gratis (auditar)",lang:"EN",url:"https://www.coursera.org/professional-certificates/facebook-marketing-analytics",rel:"Análisis de campañas publicitarias en Meta. Evaluación de marketing mix y A/B testing.",pri:"MEDIA",use:"Optimización científica de las campañas Meta Ads de Litper. Mejor asignación de presupuesto entre H1, Cuenta 1, Ecuador."}
+    ]
+  },
+  {
+    id:"technical", tab:"🔧 Técnico", title:"🔧 Nivel Técnico — Desarrollo & ML",
+    sub:"Construir las herramientas, no solo usarlas", color:"var(--amber)",
+    courses:[
+      {n:"Machine Learning Specialization — Andrew Ng (Stanford)",pl:"Coursera",dur:"3 meses",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/specializations/machine-learning-introduction",rel:"Fundamentos de ML: regresión, clasificación, redes neuronales, árboles de decisión. La base teórica que necesitas.",pri:"MEDIA",use:"Entender y mejorar el Semáforo de Ciudades ML. Diseñar nuevos modelos de predicción para logística."},
+      {n:"LangChain for LLM Application Development",pl:"DeepLearning.AI",dur:"1-2 horas",cost:"Gratis",lang:"EN",url:"https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",rel:"Construir aplicaciones con LLMs usando LangChain: cadenas, agentes, memoria, herramientas.",pri:"COMPLEMENTARIA",use:"Arquitectura más robusta para los agentes de Litper. Integrar tools de forma más inteligente."},
+      {n:"Building Systems with ChatGPT API",pl:"DeepLearning.AI",dur:"1-2 horas",cost:"Gratis",lang:"EN",url:"https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/",rel:"Diseñar sistemas completos que usan LLMs: moderación, cadena de prompts, evaluación de outputs.",pri:"COMPLEMENTARIA",use:"Mejorar la arquitectura de Sofía (chatbot WhatsApp). Implementar guardrails y evaluación automática."}
+    ]
+  },
+  {
+    id:"team", tab:"👥 Equipo", title:"👥 Nivel Equipo — Capacitación general",
+    sub:"Que todos hablen el mismo idioma de IA", color:"var(--sky)",
+    courses:[
+      {n:"Google AI Essentials",pl:"Coursera",dur:"5 horas",cost:"Gratis (certificado incluido)",lang:"EN con subs ES",url:"https://www.coursera.org/learn/google-ai-essentials",rel:"Fundamentos de IA, diseño de prompts y aplicaciones prácticas en escenarios laborales. El mejor punto de partida para el equipo.",pri:"ALTA",use:"Curso obligatorio para Catalina, Jimmy, Evan, Angie, Felipe, Karen. Base mínima de cultura IA."},
+      {n:"Prompt Engineering for ChatGPT — Vanderbilt",pl:"Coursera",dur:"18 horas",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/learn/prompt-engineering",rel:"Curso profundo sobre prompt engineering: patrones, few-shot, chain-of-thought, meta-prompting.",pri:"MEDIA",use:"Que el equipo de ops sea autónomo con IA. Que puedan crear y mejorar prompts sin depender de Jeferson."},
+      {n:"Excel Skills for Business — Macquarie University",pl:"Coursera",dur:"6 meses (flexible)",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/specializations/excel",rel:"Excel avanzado: fórmulas, tablas dinámicas, automatización con macros.",pri:"COMPLEMENTARIA",use:"Equipo de ops necesita manejar reportes de Dropi, análisis de carriers y métricas sin depender de herramientas externas."}
+    ]
+  },
+  {
+    id:"advanced", tab:"🚀 Avanzado", title:"🚀 Nivel Avanzado — Visión a futuro",
+    sub:"Lo que viene después de dominar lo básico", color:"var(--purple)",
+    courses:[
+      {n:"Deep Learning Specialization — Andrew Ng",pl:"Coursera",dur:"5 meses",cost:"Gratis (auditar)",lang:"EN con subs ES",url:"https://www.coursera.org/specializations/deep-learning",rel:"Redes neuronales, CNNs, RNNs, transformers. La formación completa en deep learning.",pri:"COMPLEMENTARIA",use:"Si Litper decide construir modelos propios de predicción logística o visión por computador para control de calidad."},
+      {n:"MLOps Specialization — DeepLearning.AI",pl:"Coursera",dur:"4 meses",cost:"Gratis (auditar)",lang:"EN",url:"https://www.coursera.org/specializations/machine-learning-engineering-for-production-mlops",rel:"Llevar modelos de ML a producción: data pipelines, model serving, monitoring, CI/CD para ML.",pri:"COMPLEMENTARIA",use:"Produccionizar el Semáforo de Ciudades y futuros modelos de LastMile OS para servir a miles de usuarios."},
+      {n:"Full Stack LLM Bootcamp",pl:"YouTube / FSDL",dur:"10+ horas",cost:"Gratis",lang:"EN",url:"https://fullstackdeeplearning.com/",rel:"Bootcamp completo: desde prompts hasta deployment de aplicaciones LLM en producción.",pri:"COMPLEMENTARIA",use:"Visión completa de cómo construir y desplegar productos basados en LLMs. Ideal antes de lanzar LastMile OS SaaS."}
+    ]
+  }
+];
+
+const priMap={ALTA:'p-a',MEDIA:'p-m',COMPLEMENTARIA:'p-c'};
+
+function render(){
+  const tabs=document.getElementById('tabs');
+  const content=document.getElementById('content');
+  data.forEach((l,i)=>{
+    const btn=document.createElement('button');
+    btn.className='tab'+(i===0?' on':'');
+    btn.textContent=l.tab;
+    btn.dataset.id=l.id;
+    btn.onclick=()=>switchTab(l.id);
+    tabs.appendChild(btn);
+
+    const sec=document.createElement('div');
+    sec.className='lvl'+(i===0?' on':'');
+    sec.id='lvl-'+l.id;
+    let h=`<div class="lh"><h2>${l.title}</h2><p class="sub" style="color:${l.color}">${l.sub}</p></div>`;
+    l.courses.forEach(c=>{
+      h+=`<div class="cc" onclick="this.classList.toggle('exp')">
+        <div class="ct"><div class="cn">${c.n}</div><span class="pb ${priMap[c.pri]}">${c.pri}</span></div>
+        <div class="cm">
+          <span class="mt">📚 ${c.pl}</span>
+          <span class="mt">⏱ ${c.dur}</span>
+          <span class="mt">💰 ${c.cost}</span>
+          <span class="mt">🌐 ${c.lang}</span>
+        </div>
+        <div class="cd"><div class="di">
+          <div class="dr"><span class="dl">Relevancia:</span><span class="dv">${c.rel}</span></div>
+          <div class="dr"><span class="dl">Uso en Litper:</span><span class="dv">${c.use}</span></div>
+          <a href="${c.url}" target="_blank" class="cl" onclick="event.stopPropagation()">Ir al curso →</a>
+        </div></div>
+      </div>`;
+    });
+    sec.innerHTML=h;
+    content.appendChild(sec);
+  });
+}
+
+function switchTab(id){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.id===id));
+  document.querySelectorAll('.lvl').forEach(s=>s.classList.toggle('on',s.id==='lvl-'+id));
+}
+
+render();
+</script>
+</body>
+</html>
